@@ -1,6 +1,8 @@
 ### hi, i'm krish
 
-data science @ vit. i build web apps and train models, mostly in typescript and python.
+data science @ vit
+
+`while alive: build(); break_things(); learn()`
 
 ---
 
