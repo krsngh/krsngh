@@ -1,10 +1,8 @@
-### looping through life
-
-hi, i'm krish · data science @ vit
+looping through life
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,ts,nextjs,react,tailwind,supabase,postgres,figma,githubactions,git" alt="python, pytorch, scikit-learn, typescript, next.js, react, tailwind, supabase, postgres, figma, github actions, git" height="32" />
 
-### stdout
+### builds so far
 
 - [parqo](https://github.com/krsngh/parqo): a next.js and supabase app for finding parking across delhi, with live reports from drivers.
 - [yojana](https://github.com/krsngh/farmer-scheme-policy-intelligence): python nlp on 1,500 farmer interviews about welfare schemes. paper in preparation for a **q1 journal**.
