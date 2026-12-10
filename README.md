@@ -1,8 +1,6 @@
 ### hi, i'm krish
 
-data science undergrad at VIT. I build software for problems you can see from a Delhi street or an Andhra farm, and then I measure whether it actually works.
-
-mostly TypeScript for products and Python for models.
+data science @ vit. i build web apps and train models, mostly in typescript and python.
 
 ---
 
