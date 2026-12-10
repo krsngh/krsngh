@@ -4,7 +4,7 @@ hi, i'm krish · data science @ vit
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,ts,nextjs,react,tailwind,supabase,postgres,figma,githubactions,git" alt="python, pytorch, scikit-learn, typescript, next.js, react, tailwind, supabase, postgres, figma, github actions, git" height="32" />
 
-### things i've made
+### stdout
 
 - [parqo](https://github.com/krsngh/parqo): a next.js and supabase app for finding parking across delhi, with live reports from drivers.
 - [yojana](https://github.com/krsngh/farmer-scheme-policy-intelligence): python nlp on 1,500 farmer interviews about welfare schemes. paper in preparation for a **q1 journal**.
