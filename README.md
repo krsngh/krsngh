@@ -16,8 +16,8 @@ data science @ vit · looping through life
   <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,opencv,react,ts" alt="python, fastapi, pytorch, opencv, react, typescript" height="20" />
 - [**flowlens**](https://github.com/krsngh/flowlens): real-time network intrusion detection that explains every alert. i built the live dashboard.<br>
   <img src="https://skillicons.dev/icons?i=py,sklearn" alt="python, scikit-learn" height="20" />
-- [**papers**](https://papers.codechefvit.com) & [**cook-off 10.0**](https://github.com/CodeChefVIT/cookoff-portal-10.0): ui/ux for codechef-vit's past-paper portal (41k+ students) and its flagship coding contest.<br>
-  <img src="https://skillicons.dev/icons?i=figma" alt="figma" height="20" />
+- [**papers**](https://papers.codechefvit.com) & [**cook-off 10.0**](https://github.com/CodeChefVIT/cookoff-portal-10.0): for codechef-vit. made the logo, ui and some frontend features of the past-paper portal (41k+ students), and the ui/ux of its flagship coding contest.<br>
+  <img src="https://skillicons.dev/icons?i=figma,nextjs,ts,tailwind" alt="figma, next.js, typescript, tailwind" height="20" />
 
 ### elsewhere
 
