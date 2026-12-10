@@ -13,7 +13,8 @@ mostly TypeScript for products and Python for models.
 <sub>Next.js · Supabase · Leaflet · 41 tests in CI</sub>
 
 **Why don't farmers who know about a welfare scheme sign up for it?**<br>
-[**listening to farmers**](https://github.com/krsngh/farmer-scheme-policy-intelligence): an NLP study of 1,500 farmer interviews from Chittoor, Andhra Pradesh. I propose two sentiment models built around the questionnaire (QSI-ModernBERT and QUEST-Net). A fine-tuned ModernBERT reaches 0.765 macro-F1, ahead of zero-shot LLMs. Paper in preparation.<br>
+[**yojana**](https://github.com/krsngh/farmer-scheme-policy-intelligence): an NLP study of 1,500 farmer interviews from Chittoor, Andhra Pradesh. I propose two sentiment models built around the questionnaire (QSI-ModernBERT and QUEST-Net). A fine-tuned ModernBERT reaches 0.765 macro-F1, ahead of zero-shot LLMs.<br>
+Research paper in preparation for submission to a **Q1 journal**.<br>
 <sub>PyTorch · ModernBERT · SetFit · LLM benchmarking</sub>
 
 **Can an intrusion detector tell you *why* it flagged a connection?**<br>
