@@ -1,43 +1,27 @@
-<div align="center">
+### hi, i'm krish
 
-# Hi, I'm Krish
+data science undergrad at VIT. I build software for problems you can see from a Delhi street or an Andhra farm, and then I measure whether it actually works.
 
-**I build web products for everyday problems.** Right now that's **Parqo**, a parking app for Delhi.
-
-</div>
+mostly TypeScript for products and Python for models.
 
 ---
 
-## Featured project
+### questions i'm working on
 
-### [Parqo](https://github.com/krsngh/parqo): find parking across Delhi
+**Where can I park in Delhi, what will it cost, and is there space right now?**<br>
+[**parqo**](https://github.com/krsngh/parqo): a map-first parking app built on published municipal tariffs, EV connector data, driveways rented by the hour and live reports from drivers. It searches along your route and falls back to Delhi Metro park-and-ride when your destination is full.<br>
+<sub>Next.js · Supabase · Leaflet · 41 tests in CI</sub>
 
-Twenty minutes circling Connaught Place. A ₹100 ticket for a lot that turns out to be full. A charger that doesn't fit your car. In Delhi, parking is a guessing game.
+**Why don't farmers who know about a welfare scheme sign up for it?**<br>
+[**listening to farmers**](https://github.com/krsngh/farmer-scheme-policy-intelligence): an NLP study of 1,500 farmer interviews from Chittoor, Andhra Pradesh. I propose two sentiment models built around the questionnaire (QSI-ModernBERT and QUEST-Net). A fine-tuned ModernBERT reaches 0.765 macro-F1, ahead of zero-shot LLMs. Paper in preparation.<br>
+<sub>PyTorch · ModernBERT · SetFit · LLM benchmarking</sub>
 
-Parqo replaces the guessing with answers: where you can park, what it really costs, and whether there is space right now, using published municipal tariffs and live reports from drivers standing next to the spot.
-
-- **Route-aware search:** enter a destination and see only the parking along the way, with a Delhi Metro park-and-ride fallback when it's full
-- **EV and private spots:** charger connector types and speeds, plus driveways that owners rent out by the hour
-- **Trustworthy data:** driver reports checked server-side for proximity and spam, and a moderated queue for new spots
-- **Installable:** works as an app on your phone, with no sign-up and no ads
-
-`Next.js` `React` `TypeScript` `Supabase (Postgres)` `Leaflet` `Tailwind CSS` `Vitest` `GitHub Actions`
-
-[View the repository](https://github.com/krsngh/parqo) · [Read the docs](https://github.com/krsngh/parqo#readme) · [Report wrong parking data](https://github.com/krsngh/parqo/issues/new?template=data_correction.yml)
+**Can an intrusion detector tell you *why* it flagged a connection?**<br>
+[**flowlens**](https://github.com/krsngh/flowlens): real-time network anomaly detection on CIC-IDS2017 that explains every flagged flow with TreeSHAP, shown on a live dashboard. Built as a team project.<br>
+<sub>LightGBM · Isolation Forest · SHAP · Streamlit</sub>
 
 ---
 
-## Tech I work with
+### find me
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-149eca?logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06b6d4?logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f05032?logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?logo=githubactions&logoColor=white)
-
-## Say hello
-
-Found a bug or a wrong parking price in Parqo? [Open an issue](https://github.com/krsngh/parqo/issues/new/choose). Ideas and feedback are welcome.
+[linkedin](https://linkedin.com/in/krishsinghvit) · [leetcode](https://leetcode.com/kr_isshhhh)
