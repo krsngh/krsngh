@@ -1,8 +1,6 @@
-### hi, i'm krish
+### looping through life
 
-data science @ vit · looping through life
-
-`while alive: build(); break_things(); learn()`
+hi, i'm krish · data science @ vit
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,ts,nextjs,react,tailwind,supabase,postgres,figma,githubactions,git" alt="python, pytorch, scikit-learn, typescript, next.js, react, tailwind, supabase, postgres, figma, github actions, git" height="32" />
 
