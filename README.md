@@ -8,10 +8,19 @@ data science @ vit · looping through life
 
 ### things i've made
 
-- [**parqo**](https://github.com/krsngh/parqo): find parking across delhi, with municipal tariffs, ev chargers and live reports from drivers.
-- [**yojana**](https://github.com/krsngh/farmer-scheme-policy-intelligence): nlp on 1,500 farmer interviews about welfare schemes. paper in preparation for a **q1 journal**.
-- [**papers**](https://papers.codechefvit.com): designed the ui for codechef-vit's past-year question paper portal.
-- [**cook-off 10.0**](https://github.com/CodeChefVIT/cookoff-portal-10.0): designed the ui for the portal of codechef-vit's flagship coding contest.
+- [**parqo**](https://github.com/krsngh/parqo): find parking across delhi, with municipal tariffs, ev chargers and live reports from drivers.<br>
+  <sub>next.js · typescript · supabase · leaflet</sub>
+- [**yojana**](https://github.com/krsngh/farmer-scheme-policy-intelligence): nlp on 1,500 farmer interviews about welfare schemes, with two new sentiment models. paper in preparation for a **q1 journal**.<br>
+  <sub>python · pytorch · transformers (modernbert) · setfit</sub>
+- [**flowlens**](https://github.com/krsngh/flowlens): real-time network intrusion detection that explains every alert. team project; i built the live dashboard.<br>
+  <sub>python · lightgbm · shap · streamlit</sub>
+
+### work for vit clubs & chapters
+
+- [**cook-off 10.0**](https://github.com/CodeChefVIT/cookoff-portal-10.0) · codechef-vit: co-designed the ui/ux of the contest portal for codechef-vit's flagship coding event at gravitas '25, a leetcode-style flow through rounds and questions.<br>
+  <sub>figma · ui/ux</sub>
+- [**papers**](https://papers.codechefvit.com) · codechef-vit: designed the ui for the past-year cat and fat paper portal, used by 41k+ students.<br>
+  <sub>figma · ui/ux</sub>
 
 ### elsewhere
 
