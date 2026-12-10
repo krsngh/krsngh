@@ -12,6 +12,8 @@ data science @ vit · looping through life
   <img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind" alt="next.js, typescript, supabase, tailwind" height="20" />
 - [**yojana**](https://github.com/krsngh/farmer-scheme-policy-intelligence): nlp on 1,500 farmer interviews about welfare schemes. paper in preparation for a **q1 journal**.<br>
   <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn" alt="python, pytorch, scikit-learn" height="20" />
+- [**cinemind**](https://github.com/rishith-gg/cinemind-ai): local-first ai that turns raw film footage into searchable shots and a rough cut for davinci resolve. my idea, built with a team of three.<br>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,opencv,react,ts" alt="python, fastapi, pytorch, opencv, react, typescript" height="20" />
 - [**flowlens**](https://github.com/krsngh/flowlens): real-time network intrusion detection that explains every alert. i built the live dashboard.<br>
   <img src="https://skillicons.dev/icons?i=py,sklearn" alt="python, scikit-learn" height="20" />
 - [**papers**](https://papers.codechefvit.com) & [**cook-off 10.0**](https://github.com/CodeChefVIT/cookoff-portal-10.0): ui/ux for codechef-vit's past-paper portal (41k+ students) and its flagship coding contest.<br>
