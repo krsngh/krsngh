@@ -1,6 +1,4 @@
-### looping through life
-
-hi, i'm krish · data science @ vit
+looping through life
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,ts,nextjs,react,tailwind,supabase,postgres,figma,githubactions,git" alt="python, pytorch, scikit-learn, typescript, next.js, react, tailwind, supabase, postgres, figma, github actions, git" height="32" />
 
