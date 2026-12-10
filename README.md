@@ -4,7 +4,7 @@ looping through life
 
 ### builds so far
 
-- [parqo](https://github.com/krsngh/parqo): a next.js and supabase app for finding parking across delhi, with live reports from drivers. [on the map ↗](https://parqo-delhi.vercel.app)
+- [parqo](https://github.com/krsngh/parqo): a next.js and supabase app for finding parking across delhi, with live reports from drivers. [on the map](https://parqo-delhi.vercel.app)
 - [yojana](https://github.com/krsngh/farmer-scheme-policy-intelligence): python nlp on 1,500 farmer interviews about welfare schemes. paper in preparation for a **q1 journal**.
 - [cinemind](https://github.com/rishith-gg/cinemind-ai): local-first ai in python and react that turns raw film footage into a rough cut. my idea, built with a team of three.
 - [flowlens](https://github.com/krsngh/flowlens): python intrusion detection that explains every alert. i built the live streamlit dashboard.
