@@ -9,7 +9,7 @@ looping through life
 - [cinemind](https://github.com/rishith-gg/cinemind-ai): local-first ai in python and react that turns raw film footage into a rough cut. my idea, built with a team of three.
 - [flowlens](https://github.com/krsngh/flowlens): python intrusion detection that explains every alert. i built the live streamlit dashboard.
 - [papers](https://papers.codechefvit.com) & [cook-off 10.0](https://github.com/CodeChefVIT/cookoff-portal-10.0): logo, ui and frontend for codechef-vit's past-paper portal (41k+ students), and ui/ux for its flagship coding contest.<br>
-  <img src="https://skillicons.dev/icons?i=figma" alt="figma" height="20" />
+
 
 ### elsewhere
 
